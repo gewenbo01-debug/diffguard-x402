@@ -1,6 +1,8 @@
 # DiffGuard x402 · Git Diff & AI Coding Agent PR Firewall
 
 [![DiffGuard MCP](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/diffguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/diffguard-x402)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-diffguard-x402-ddd9bcad/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-diffguard-x402-ddd9bcad)
+
 
 Deterministic sub-5ms unified `git diff`, Pull Request, and pre-commit security firewall catching leaked `.env`/API keys, destructive `DROP TABLE` mutations, `rejectUnauthorized: false` TLS/CORS downgrades, `.skip()`/`|| true` CI tampering, and `git+http://` / `postinstall` lockfile hijacks.
 
