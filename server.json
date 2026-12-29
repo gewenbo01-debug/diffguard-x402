@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gewenbo01-debug/diffguard-x402",
-  "description": "Git Diff, AI coding agent patch & PR security firewall catching secrets, DROP TABLE, TLS/auth downgrades & CI tampering ($0.002).",
+  "description": "Git Diff & PR security firewall catching secrets, DROP TABLE, TLS downgrades & CI tampering ($0.002).",
   "repository": {
     "url": "https://github.com/gewenbo01-debug/diffguard-x402",
     "source": "github"
