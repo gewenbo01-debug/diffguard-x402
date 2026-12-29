@@ -15,7 +15,7 @@ const TOOL_LIST = [
   {
     name: "audit_diff_patch",
     description:
-      "Deterministic git diff & pre-commit firewall: flags DROP TABLE, leaked .env/API keys, TLS/CORS downgrades, RCE eval/curl|bash & removed auth checks in unified diffs.",
+      "Deterministic git diff & pre-commit firewall: flags DROP TABLE, leaked env-file/API keys, TLS/CORS downgrades, RCE eval/curl|bash & removed auth checks in unified diffs.",
     annotations: {
       title: "Git Diff & Pre-Commit Firewall",
       readOnlyHint: true,
@@ -64,7 +64,7 @@ const TOOL_LIST = [
   {
     name: "harden_diff_patch",
     description:
-      "Sanitize unified git diffs by stripping .env/PEM hunks, removing DROP TABLE/TLS bypasses & restoring deleted auth or assertion lines in <5ms.",
+      "Sanitize unified git diffs by stripping env-file/PEM hunks, removing DROP TABLE/TLS bypasses & restoring deleted auth or assertion lines in <5ms.",
     annotations: {
       title: "Deterministic Git Diff Sanitizer",
       readOnlyHint: true,
